@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-14 03:53+0200\n"
-"PO-Revision-Date: 2026-10-04 10:51+0000\n"
+"PO-Revision-Date: 2026-12-08 13:51+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: zh_CN\n"
@@ -15,7 +15,7 @@ msgstr ""
 
 #: files/BudsLink-Companion@maniacx.github.com/lib/panelPopupMenu.js:116
 msgid "Expand submenu"
-msgstr ""
+msgstr "展开子菜单"
 
 #: files/BudsLink-Companion@maniacx.github.com/lib/popupMenuWidget.js:72
 msgid "Pin to panel"
@@ -23,11 +23,11 @@ msgstr "固定到面板"
 
 #: files/BudsLink-Companion@maniacx.github.com/lib/popupMenuWidget.js:85
 msgid "Device settings"
-msgstr ""
+msgstr "设备设置"
 
 #: files/BudsLink-Companion@maniacx.github.com/lib/popupMenuWidget.js:95
 msgid "Collapse submenu"
-msgstr ""
+msgstr "收起子菜单"
 
 #: files/BudsLink-Companion@maniacx.github.com/lib/popupMenuWidget.js:101
 msgid "Disconnect"
@@ -35,7 +35,7 @@ msgstr "断开连接"
 
 #. metadata.json->name
 msgid "BudsLink Companion"
-msgstr ""
+msgstr "BudsLink 伴侣应用"
 
 #. metadata.json->description
 msgid ""
