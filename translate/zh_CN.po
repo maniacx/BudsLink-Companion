@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-13 08:26+0200\n"
-"PO-Revision-Date: 2026-09-18 20:48+0000\n"
+"PO-Revision-Date: 2026-12-08 13:51+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/budslink/budslink-companion-plasma-widget/zh_Hans/>\n"
@@ -20,7 +20,7 @@ msgstr "电池水平"
 
 #: contents/ui/DeviceHeader.qml
 msgid "Device settings"
-msgstr ""
+msgstr "设备设置"
 
 #: contents/ui/main.qml
 msgid "Demo Device"
